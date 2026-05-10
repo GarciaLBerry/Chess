@@ -1,0 +1,14 @@
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\bin\Debug\net8.0\ChessDramaEngine.exe
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\bin\Debug\net8.0\ChessDramaEngine.deps.json
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\bin\Debug\net8.0\ChessDramaEngine.runtimeconfig.json
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\bin\Debug\net8.0\ChessDramaEngine.dll
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\bin\Debug\net8.0\ChessDramaEngine.pdb
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.AssemblyInfoInputs.cache
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.AssemblyInfo.cs
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.csproj.CoreCompileInputs.cache
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.dll
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\refint\ChessDramaEngine.dll
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.pdb
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ChessDramaEngine.genruntimeconfig.cache
+C:\Users\Garci\source\repos\ChessDramaEngine\ChessDramaEngine\obj\Debug\net8.0\ref\ChessDramaEngine.dll
